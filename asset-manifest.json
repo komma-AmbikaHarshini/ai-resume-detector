@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ai-resume-detector/static/css/main.f06d42a9.css",
+    "main.js": "/ai-resume-detector/static/js/main.667c148a.js",
+    "index.html": "/ai-resume-detector/index.html",
+    "main.f06d42a9.css.map": "/ai-resume-detector/static/css/main.f06d42a9.css.map",
+    "main.667c148a.js.map": "/ai-resume-detector/static/js/main.667c148a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f06d42a9.css",
+    "static/js/main.667c148a.js"
+  ]
+}
